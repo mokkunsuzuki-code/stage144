@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "stage": "143",
+    "benchmark": "handshake_latency",
+    "backend": "real",
+    "host": "127.0.0.1",
+    "port": 9033,
+    "n": 10,
+    "warmup": 3,
+    "started_at_unix": 1766126917.3186188,
+    "python": "3.10.14 (main, Nov 25 2025, 09:44:48) [Clang 17.0.0 (clang-1700.4.4.1)]",
+    "platform": "Darwin 25.0.0 (arm64)",
+    "env": {
+      "QSP_SIGNATURE_BACKEND": "real",
+      "QSP_SPHINCS_DYLIB": "/Users/motohiro/work/pqclean_build_sphincs/out/libpqclean_sphincs.dylib",
+      "QSP_PQCLEAN_SCHEME": "sphincs-sha2-256f-simple",
+      "QSP_PQCLEAN_IMPL": "clean"
+    }
+  },
+  "summary": {
+    "count": 10,
+    "min_ms": 50.938958000187995,
+    "max_ms": 51.23766699944099,
+    "mean_ms": 51.08697499999835,
+    "p50_ms": 51.07250000037311,
+    "p95_ms": 51.23766699944099,
+    "stdev_ms": 0.08553545103724443
+  },
+  "durations_ms": [
+    51.23766699944099,
+    51.15233400101715,
+    51.116874999934225,
+    50.975916999959736,
+    50.938958000187995,
+    51.07250000037311,
+    51.04120799842349,
+    51.046874999883585,
+    51.1250409999775,
+    51.16237500078569
+  ]
+}
